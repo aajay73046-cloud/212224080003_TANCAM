@@ -29,6 +29,7 @@ The 3D model was successfully created using the Sweep feature in the Part Design
 ## 5. Output
 
 **Output Screenshot:
+<img width="1600" height="827" alt="WhatsApp Image 2026-12-10 at 4 27 48 PM" src="https://github.com/user-attachments/assets/65929ce6-1c78-42ed-be88-16ce90b5555f" />
 
 
 
@@ -36,4 +37,4 @@ The 3D model was successfully created using the Sweep feature in the Part Design
 
 ## 6. Drive Link
 
-**Drive Link:**
+**Drive Link:https://drive.google.com/file/d/1gRDbB9FAK9BtJ8XYLLCijKpmOP8bUw7h/view?usp=drive_link
